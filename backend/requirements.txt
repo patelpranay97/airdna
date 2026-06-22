@@ -1,0 +1,6 @@
+pytest>=7.0
+fastapi>=0.110
+uvicorn[standard]>=0.27
+apscheduler>=3.10
+httpx>=0.27          # used by real sources in Phase 3
+pydantic>=2.0

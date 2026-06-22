@@ -1,0 +1,17 @@
+# Secrets
+.env
+backend/.env
+.vscode/mcp.json
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite
+*.db
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
